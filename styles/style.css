@@ -1,0 +1,136 @@
+@import url('https://fonts.googleapis.com/css2?family=Krona+One&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    padding: 0%;
+    margin: 0%;
+}
+
+:root{
+    --color-primario: #000000;
+    --color-secundario: #F6F6F6;
+    --color-terciario: #22d4FD;
+
+    --fuente-principal: 'Krona One', sans-serif;
+    --fuente-secundaria: 'Montserrat', sans-serif;
+}
+
+body{
+    background-color: var(--color-primario);
+    color: var(--color-secundario);
+    box-sizing: border-box;
+}
+
+strong{
+    color: var(--color-terciario);
+}
+
+.presentacion{
+    display: flex;
+    align-items: center;
+    padding: 5% 10%;
+    justify-content: space-between;
+    gap: 80px;
+}
+
+.texto{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.texto_titulo{
+    font-size: 2.25rem ;
+    font-family: var(--fuente-principal);
+    font-weight: 300;
+}
+
+.texto_contenido{
+    font-size: 1.5rem;
+    font-family: var(--fuente-secundaria);
+}
+
+.enlaces{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+}
+
+.presentacion_enlaces_subtitulo{
+    font-family: var(--fuente-secundaria);
+    font-weight: 400;
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.enlaces_estilo{
+    width: 230px;
+    text-align: center;
+    padding: 21.5px 0;
+    font-family: var(--fuente-secundaria);
+    font-weight: 600;
+    font-size: 1.5rem;
+    border-radius: 16px;
+    text-decoration: none;
+    color: var(--color-secundario);
+    border: 2px solid var(--color-terciario);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+}
+
+.enlaces_estilo:hover{
+    background-color: #272727;
+    color:var(--color-secundario);
+    transition: 0.3s;
+}
+
+.footer{
+    background-color: var(--color-terciario);
+    color: var(--color-primario);
+    text-align: center;
+    font-family: var(--fuente-secundaria);
+    font-size: 1.5rem;
+    font-weight: 400;
+    padding: 24px;
+}
+
+.header{
+    display: flex;
+    padding: 2% 0% 0% 15% ;
+}
+
+.header_anclas{
+    text-decoration: none;
+    color: var(--color-terciario);
+    font-family: var(--fuente-secundaria);
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+.header_navegacion{
+    display: flex; 
+    gap: 80px;
+}
+
+.Imagen{
+    width: auto;
+}
+
+
+@media (max-width: 1200px) {
+    .presentacion{
+        flex-direction: column-reverse;
+        padding: 5% ;
+    }
+    .header{
+        justify-content: center;
+        padding: 10%;
+    }
+    .texto{
+        width: auto;
+    }
+}
